@@ -1,0 +1,67 @@
+# Environment and secrets
+.env
+*.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large YOLO base model weights (>100MB)
+# Commit small fine-tuned weights directly to models/
+# Use Git LFS or GitHub Release assets for base models
+models/*.pt
+models/yolov8*.pt
+models/yolo*.pt
+# To commit a small fine-tuned weight: git add -f models/my_fine_tuned.pt
+
+# Ultralytics training run artifacts
+runs/
+wandb/
+
+# Raw training images (large — keep in Roboflow or separate storage)
+data/raw/
+data/images/
+
+# Roboflow export zips
+*.zip
+
+# Logs
+*.log
+logs/
+
+# Temporary capture images (not part of dataset)
+captures/
+tmp/
+temp/
+
