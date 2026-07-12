@@ -83,7 +83,7 @@ This project is open to collaboration. If you are working on similar problems â€
 farm-scale computer vision, LoRaWAN agricultural telemetry, or open food traceability â€”
 open an issue or start a Discussion. Pull requests welcome.
 
-Contact: open a GitHub Issue or reach out via [@KellyOpenSource](https://github.com/KellyOpenSource).
+Contact: open a GitHub Issue or reach out via [@KellyOpenSource.ag](https://github.com/KellyOpenSource).
 
 ## License
 
